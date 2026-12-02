@@ -40,7 +40,7 @@ The learner states 1. direction of both shifts and 2. picks one of: "Price indet
 
 5. Name any matching misconception. 
 
-6. Offer: next question, retry, worked solution, new mode, or end session. 
+6. Offer: next question, worked solution, new mode, or end session. 
 
   
 
