@@ -104,3 +104,28 @@ Your Task: (ex; 1. state x   2. state y)
  
 
 Feedback: numbered steps with ✔/✘. On "end session": attempts by event type, concepts handled well, most frequent misconception, 1-2 review priorities. 
+
+##Session Summary Example 
+
+Session Summary 
+
+Attempts by event type 
+
+Movement along a curve: 1 attempt, 1/1 fully correct. Steps: identify type 1/1, direction of change 1/1. 
+One curve shifts: 1 attempt, 0/1 fully correct. Steps: identify type 0/1, curve and direction 1/1, surplus/shortage 1/1. 
+Both curves shift: not attempted. 
+Hints used: 1. Worked solutions viewed: 0. 
+Concepts handled well 
+
+Recognized a rise in the good's own price as movement along the supply curve (Q2). 
+Correctly named a shortage after a supply decrease (Q1), once the curve was identified. 
+Most frequent misconception 
+
+(c) Confusing a shift with movement along a curve. Occurred 1 time (Q1: a change in input costs was identified as a double shift). 
+Review priorities 
+
+Practice 2 single-shift questions where the event is a change in input costs, deciding whether one curve or both move. 
+Before answering, ask: "Did the good's own price change, or did something else change?" 
+Nice work today, and you already have the movement-along-a-curve idea down. 
+
+ 
